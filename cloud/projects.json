@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "tracepath-planner",
+    "name": "Tracepath",
+    "key": "plan",
+    "description": "A dependency-aware Gantt planner with cycle detection, critical path analysis and schedule slack.",
+    "source": "https://github.com/Anhvu1107/tracepath-planner"
+  }
+]
