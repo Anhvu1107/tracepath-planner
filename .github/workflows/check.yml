@@ -19,6 +19,10 @@ jobs:
       - run: npm test
       - run: npm run test:smoke
       - run: npm run build
+      - run: npm run build:overview
+      - run: npm run test:landing
+        env:
+          CHROME_CHANNEL: chrome
       - run: npm run test:browser
         env:
           CHROME_CHANNEL: chrome

@@ -507,10 +507,10 @@ export function Access({
       <div className="ac-gate">
         <div className="account-frame">
           <div className="account-art">
-            <div className="ac-brand">
+            <a className="ac-brand" href="./" title="Product overview">
               <ProductIcon size={40} />
               {name}
-            </div>
+            </a>
             <ProductArt />
             <div className="product-benefit">
               <h2>See what drives delivery.</h2>
@@ -520,6 +520,9 @@ export function Access({
             </div>
           </div>
           <div className="ac-box">
+            <a className="ac-home" href="./">
+              ← Tracepath overview
+            </a>
             {message && <div role="status">{message}</div>}
             {session ? (
               <Login enter={enter} />
@@ -557,6 +560,14 @@ export function Access({
             <>
               <div>
                 <ShieldCheck size={17} />
+                <a
+                  href="./"
+                  className="ac-back"
+                  title="Product overview"
+                  aria-label="Product overview"
+                >
+                  ←
+                </a>
                 <b>{user.username}</b>
                 <span>{role}</span>
               </div>

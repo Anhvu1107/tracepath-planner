@@ -41,7 +41,9 @@ try {
       page.on("response", (r) => {
         if (r.status() >= 400) errors.push(r.url() + " " + r.status());
       });
-      await page.goto(process.env.DEMO_URL || local, { timeout: 30000 });
+      await page.goto(process.env.DEMO_URL || local + "/app.html", {
+        timeout: 30000,
+      });
       await checkLogin(page, app, local, demo);
 
       await page.locator("h1").waitFor();
