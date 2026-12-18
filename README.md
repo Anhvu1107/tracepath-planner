@@ -2,9 +2,9 @@
 
 A dependency-aware Gantt planner with cycle detection, critical path analysis and schedule slack.
 
-[Run locally](#run-locally) · [CI results](https://github.com/Anhvu1107/tracepath-planner/actions/workflows/check.yml) · [Business rules](src/domain.ts) · [API tests](test/api.test.ts)
+[Explore Tracepath](https://anhvu1107.github.io/tracepath-planner/) · [Run locally](#run-locally) · [CI results](https://github.com/Anhvu1107/tracepath-planner/actions/workflows/check.yml) · [Business rules](src/domain.ts) · [API tests](test/api.test.ts)
 
-[![Public overview](docs/landing.png)](#run-locally)
+[![Interactive Tracepath overview](docs/landing.png)](https://anhvu1107.github.io/tracepath-planner/)
 
 ## Inside the workspace
 
@@ -14,7 +14,7 @@ A dependency-aware Gantt planner with cycle detection, critical path analysis an
 
 Increase UI implementation from six to eight days. The forecast moves Integration and Release by two days. Add Release as a dependency to see cycle rejection before saving.
 
-Select the primary action on the overview to open the application, then create an account with an email and password to get your own private workspace. Save a change, sign out, restart the server and sign in again. The same SQLite file retains your changes.
+When running locally, select the primary action on the overview to open the application, then create an account with an email and password to get your own private workspace. Save a change, sign out, restart the server and sign in again. The same SQLite file retains your changes.
 
 [Sign-in preview](docs/login.png) · [Workspace isolation tests](test/email.test.ts) · [Persistence check](test/restart.mjs)
 

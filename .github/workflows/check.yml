@@ -1,4 +1,4 @@
-name: Verify server and client
+name: Build and deploy
 on:
   push:
     branches: [main]
@@ -35,3 +35,22 @@ jobs:
         run: npm run test:restart
         env:
           CHROME_CHANNEL: chrome
+      - uses: actions/upload-pages-artifact@v3
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        with:
+          path: site-dist
+  publish:
+    needs: verify
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    concurrency:
+      group: pages
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: deployment
